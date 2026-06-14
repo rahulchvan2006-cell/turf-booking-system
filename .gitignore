@@ -1,0 +1,17 @@
+# XAMPP & IDE
+.idea/
+.vscode/
+nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.bak
+*.log
+extract_docs.py
+backend.txt
+frontend.txt
