@@ -8,9 +8,10 @@ $host = "localhost";
 $username = "root";
 $password = "";
 $database = "turf_booking_system";
+$port = 3307;
 
 // Create connection using MySQLi
-$conn = new mysqli($host, $username, $password, $database);
+$conn = new mysqli($host, $username, $password, $database, $port);
 
 // Check connection
 if ($conn->connect_error) {
