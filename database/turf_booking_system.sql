@@ -108,9 +108,10 @@ INSERT INTO admin (username, password) VALUES
 
 -- Sample Users (passwords stored as plain text for demo)
 INSERT INTO users (full_name, email, phone, password) VALUES
-('Abhishek S', 'abhishek@example.com', '9876543210', 'pass123'),
-('Chirag N', 'chirag@example.com', '9876543211', 'pass123'),
-('Harsha M', 'harsha@example.com', '9876543212', 'pass123');
+('Rahul Chavan G', 'rahul@example.com', '9876543210', 'pass123'),
+('Rakshith Gowda G', 'rakshith@example.com', '9876543211', 'pass123'),
+('Reshik M', 'reshik@example.com', '9876543212', 'pass123'),
+('Rishi P', 'rishi@example.com', '9876543213', 'pass123');
 
 -- Sample Turfs
 INSERT INTO turf (turf_name, location, price, sport_type, description) VALUES

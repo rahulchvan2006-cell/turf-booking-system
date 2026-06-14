@@ -126,12 +126,11 @@ turf-booking-system/
 
 | Name | USN |
 |---|---|
-| Abhishek S | 4VV24CI007 |
-| Appu Deekshith D | 4VV24CI020 |
-| Chirag N | 4VV24CI031 |
-| Harsha M | 4VV24CI053 |
+| Rahul Chavan G | 4VV24CI133 |
+| Rakshith Gowda G | 4VV24CI135 |
+| Reshik M | 4VV24CI139 |
+| Rishi P | 4VV24CI141 |
 
-**Guide:** Mrs. Nidhishree G, Assistant Professor, Dept. of CSE (AI & ML)
 
 ---
 
